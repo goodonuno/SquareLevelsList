@@ -1,0 +1,18 @@
+{
+    "id": 147287438,
+    "name": "SQLL FFF",
+    "author": "Пеш",
+    "creators": ["Пеш"],
+    "verifier": "Пеш",
+    "verification": "https://www.youtube.com/watch?v=lmi_5GQRvLE",
+    "percentToQualify": "100",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Vanity485_",
+            "link": "https://www.youtube.com/watch?v=lmi_5GQRvLE",
+            "percent": 100,
+            "hz": 144
+         }
+    ]
+}
