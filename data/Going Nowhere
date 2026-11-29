@@ -1,0 +1,18 @@
+{
+    "id": 152368262,
+    "name": "Going Nowhere",
+    "author": "Skore",
+    "creators": ["Skore"],
+    "verifier": "Skore",
+    "verification": "https://youtu.be/hTuVMclDYz8",
+    "percentToQualify": "66",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "4point5",
+            "link": "",
+            "percent": 89,
+            "hz": 144
+         }
+    ]
+}
