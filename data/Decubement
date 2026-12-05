@@ -1,19 +1,13 @@
 {
-    "id": 135177690,
+    "id": 153195205,
     "name": "Decubement",
-    "author": "TesseractYT",
-    "creators": ["TesseractYT"],
-    "verifier": "TesseractYT",
-    "verification": "https://youtu.be/8J_kr5nslqI?si=7om8MVrWqbN2mVyp",
+    "author": "TheZirkonXFiles",
+    "creators": ["TheZirkonXFiles"],
+    "verifier": "ignacus",
+    "verification": "none",
     "percentToQualify": "20",
     "password": "Free To Copy",
     "records": [
-        {
-            "user": "ignacus",
-            "link": "none",
-            "percent": 100,
-            "hz": 60
-        },
         {
             "user": "Dullie",
             "link": "none",
