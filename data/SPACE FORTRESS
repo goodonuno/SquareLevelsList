@@ -1,25 +1,13 @@
 {
-    "id": 137162297,
+    "id": 153392254,
     "name": "SPACE FORTRESS",
-    "author": "TesseractYT",
-    "creators": ["TesseractYT"],
-    "verifier": "TesseractYT",
-    "verification": "https://youtu.be/IpNSj49M0_4",
+    "author": "TheZirkonXFiles",
+    "creators": ["TheZirkonXFiles"],
+    "verifier": "Vanity485_",
+    "verification": "https://www.youtube.com/watch?v=AI1KuMz8BlQ",
     "percentToQualify": "22",
     "password": "Free To Copy",
     "records": [
-       {
-            "user": "Arczenn",
-            "link": "",
-            "percent": 100,
-            "hz": 60
-        },
-        {
-            "user": "Vanity485_",
-            "link": "https://www.youtube.com/watch?v=AI1KuMz8BlQ",
-            "percent": 100,
-            "hz": 144
-        },
         {
             "user": "LuigiPres1",
             "link": "https://youtu.be/W-GFSkU4My8?si=pu4b2MepgXvvlghP",
