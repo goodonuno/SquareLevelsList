@@ -1,8 +1,8 @@
 {
-    "id": 145454545,
+    "id": 152995706,
     "name": "Hyper Pozsibly ID Um",
-    "author": "TesseractYT",
-    "creators": ["TesseractYT"],
+    "author": "TheZirkonXFiles",
+    "creators": ["TheZirkonXFiles"],
     "verifier": "Vanity485_",
     "verification": "https://www.youtube.com/watch?v=Wp6Nfx624Q8",
     "percentToQualify": "74",
@@ -11,12 +11,6 @@
         {
             "user": "LuigiPres1",
             "link": "https://youtu.be/iKLaTHMxwlk?si=2V0lit7APQ5eorSs",
-            "percent": 100,
-            "hz": 60
-        },
-        {
-            "user": "Arczenn",
-            "link": "",
             "percent": 100,
             "hz": 60
         },
