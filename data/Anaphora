@@ -1,19 +1,13 @@
 {
     "id": 143696875,
     "name": "Anaphora",
-    "author": "TesseractYT",
-    "creators": ["TesseractYT"],
-    "verifier": "TesseractYT",
-    "verification": "https://www.youtube.com/watch?v=FSr61dnaoLU",
+    "author": "TheZirkonXFiles",
+    "creators": ["TheZirkonXFiles"],
+    "verifier": "4point5",
+    "verification": "https://youtu.be/UPWUyqKDbdg",
     "percentToQualify": "89",
     "password": "Free To Copy",
     "records": [
-        {
-            "user": "4point5",
-            "link": "https://youtu.be/UPWUyqKDbdg",
-            "percent": 100,
-            "hz": 144
-        },
         {
             "user": "Vanity485_",
             "link": "https://www.youtube.com/watch?v=W11NpqOqhHo",
