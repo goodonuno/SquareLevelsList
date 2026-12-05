@@ -1,21 +1,15 @@
 {
-    "id": 137859092,
+    "id": 153392259,
     "name": "ZirkonX Factorial 1",
-    "author": "TesseractYT",
+    "author": "TheZirkonXFiles",
     "creators": [
-        "TesseractYT"
+        "TheZirkonXFiles"
     ],
-    "verifier": "TesseractYT",
+    "verifier": "Veinticomma",
     "verification": "https://www.youtube.com/watch?v=jwKqF42LijY",
     "percentToQualify": "66",
     "password": "Free To Copy",
     "records": [
-        {
-            "user": "Veinticomma",
-            "link": "",
-            "percent": 100,
-            "hz": 60
-        },
         {
             "user": "ignacus",
             "link": "",
@@ -51,18 +45,6 @@
             "link": "https://youtu.be/8ZUKqTM_cjM",
             "percent": 100,
             "hz": 60
-        },
-        {
-            "user": "Arczenn",
-            "link": "",
-            "percent": 100,
-            "hz": 60
-        },
-        {
-            "user": "zed",
-            "link": "",
-            "percent": 100,
-            "hz": 120
         },
         {
             "user": "LuigiPres1",
