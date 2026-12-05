@@ -1,19 +1,13 @@
 {
-    "id": 135222356,
+    "id": 153392252,
     "name": "the on3 and the K1NG",
-    "author": "Veinticomma",
-    "creators": ["Veinticomma", "TesseractYT"],
-    "verifier": "TesseractYT",
-    "verification": "https://youtube.com/watch?v=8J_kr5nslqI&si=1NYw6wLZu3X6xMqm",
+    "author": "TheZirkonXFiles",
+    "creators": ["Veinticomma"],
+    "verifier": "4point5",
+    "verification": "https://youtu.be/u5oYLVr5hGc",
     "percentToQualify": 56,
     "password": "Free To Copy",
     "records": [
-        {
-            "user": "4point5",
-            "link": "none",
-            "percent": 100,
-            "hz": 144
-        },
         {
             "user": "zaffre",
             "link": "https://www.youtube.com/watch?v=SEiWdsXfYGU",
