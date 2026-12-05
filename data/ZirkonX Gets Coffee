@@ -1,25 +1,13 @@
 {
-    "id": 137038322,
+    "id": 153121974,
     "name": "ZirkonX Gets Coffee",
-    "author": "TesseractYT",
-    "creators": ["TesseractYT"],
-    "verifier": "TesseractYT",
-    "verification": "https://www.youtube.com/watch?v=wjz1jgfOM9c",
+    "author": "TheZirkonXFiles",
+    "creators": ["TheZirkonXFiles"],
+    "verifier": "ignacus",
+    "verification": "fuck you!",
     "percentToQualify": "79",
     "password": "Free To Copy",
     "records": [
-{
-            "user": "ignacus",
-            "link": "",
-            "percent": 100,
-            "hz": 60
-        },
-{
-            "user": "Arczenn",
-            "link": "https://youtu.be/vOqXVd1efCY",
-            "percent": 100,
-            "hz": 60
-        },
         {
             "user": "4point5",
             "link": "https://www.youtube.com/watch?v=c3i_vEmV2WI",
