@@ -1,19 +1,13 @@
 {
-    "id": 135101770,
+    "id": 153121979,
     "name": "The Hella Crazeee",
     "author": "TesseractYT",
     "creators": ["TesseractYT"],
-    "verifier": "TesseractYT",
-    "verification": "https://www.youtube.com/watch?v=lR1fR1z0uSA",
+    "verifier": "Murel",
+    "verification": "mario is missing",
     "percentToQualify": "36",
     "password": "Free To Copy",
     "records": [
-        {
-            "user": "Murel",
-            "link": "",
-            "percent": 100,
-            "hz": 60
-        },
         {
             "user": "4point5",
             "link": "https://www.youtube.com/watch?v=mXLYFoU3TdI",
@@ -26,12 +20,6 @@
             "percent": 100,
             "hz": 60
         },
-          {
-            "user": "Arczenn",
-            "link": "",
-            "percent": 100,
-            "hz": 60
-          },
             {
             "user": "LuigiPres1",
             "link": "https://www.youtube.com/watch?v=jRs2PlbVueI",
