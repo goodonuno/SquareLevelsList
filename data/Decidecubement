@@ -3,19 +3,13 @@
     "name": "Decidecubement",
     "author": "ignacus",
     "creators": [
-        "TesseractYT"
+        "TheZirkonXFiles"
     ],
     "verifier": "ignacus",
     "verification": "https://youtu.be/cBBM_bm51x0?si=7PHsFr4-S1NsrSWN",
     "percentToQualify": 79,
     "password": "Free to Copy",
     "records": [
-        {
-            "user": "Arczenn",
-            "link": "",
-            "percent": 100,
-            "hz": 60
-        },
         {
             "user": "Vanity485_",
             "link": "",
