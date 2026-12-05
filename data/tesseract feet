@@ -1,21 +1,15 @@
 {
-    "id": 136866929,
+    "id": 153434696,
     "name": "tesseract feet",
-    "author": "TesseractYT",
+    "author": "TheZirkonXFiles",
     "creators": [
-        "TesseractYT"
+        "TheZirkonXFiles"
     ],
-    "verifier": "TesseractYT",
+    "verifier": "Murel",
     "verification": "https://www.youtube.com/watch?v=kx_k0BzQmEg",
     "percentToQualify": "60",
     "password": "Free To Copy",
     "records": [
-        {
-            "user": "Murel",
-            "link": "",
-            "percent": 100,
-            "hz": 60
-        },
         {
             "user": "HelloItsMee",
             "link": "https://www.youtube.com/watch?v=i3oBNLgrdRY&t=254s",
@@ -51,18 +45,6 @@
             "link": "https://youtu.be/8ZUKqTM_cjM",
             "percent": 100,
             "hz": 60
-        },
-        {
-            "user": "Arczenn",
-            "link": "",
-            "percent": 100,
-            "hz": 60
-        },
-        {
-            "user": "zed",
-            "link": "",
-            "percent": 100,
-            "hz": 120
         },
         {
             "user": "ignacus",
