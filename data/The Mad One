@@ -1,21 +1,15 @@
 {
-    "id": 134355658,
+    "id": 153118910,
     "name": "The Mad One",
-    "author": "TesseractYT",
+    "author": "TheZirkonXFiles",
     "creators": [
-        "TesseractYT"
+        "TheZirkonXFiles"
     ],
-    "verifier": "TesseractYT",
-    "verification": "https://www.youtube.com/watch?v=PKgM3JtEyd4",
+    "verifier": "4point5",
+    "verification": "https://youtu.be/jgeBSi5S6Tw",
     "percentToQualify": "71",
     "password": "Free To Copy",
     "records": [
-        {
-            "user": "4point5",
-            "link": "",
-            "percent": 100,
-            "hz": 144
-        },
         {
             "user": "HelloItsMee",
             "link": "https://www.youtube.com/watch?v=VR9dbPDSIAM",
@@ -35,22 +29,10 @@
             "hz": 144
         },
         {
-            "user": "Arczenn",
-            "link": "",
-            "percent": 100,
-            "hz": 60
-        },
-        {
             "user": "Veinticomma",
             "link": "",
             "percent": 100,
             "hz": 60
-        },
-        {
-            "user": "zed",
-            "link": "",
-            "percent": 100,
-            "hz": 120
         },
         {
             "user": "LuigiPres1",
