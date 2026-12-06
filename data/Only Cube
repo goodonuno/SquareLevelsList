@@ -23,17 +23,23 @@
             "hz": 144
         },
         {
-            "user": "ignacus",
-            "link": "",
-            "percent": 87,
-            "hz": 60
-        },
-        {
             "user": "Speedrunner871",
             "link": "https://youtu.be/euoVKGAON0o",
             "percent": 100,
             "hz": 60,
             "date": "2026-10-18"
+        },
+        {
+            "user": "Skore",
+            "link": "https://youtu.be/HdrDtDKstWc?si=BpqSSWtJGMuFBrg0",
+            "percent": 100,
+            "hz": 240
+        },
+        {
+            "user": "ignacus",
+            "link": "",
+            "percent": 87,
+            "hz": 60
         }
     ]
 }
