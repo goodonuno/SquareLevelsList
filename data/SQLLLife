@@ -25,6 +25,12 @@
             "link": "h",
             "percent": 91,
             "hz": 60
+        },
+        {
+            "user": "Skore",
+            "link": "https://youtu.be/ly1oF9IkJxY?si=qkQkR09dVN0kLThw",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
