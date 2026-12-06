@@ -102,6 +102,12 @@
             "percent": 100,
             "hz": 180,
             "date": "2026-10-27"
+        },
+        {
+            "user": "Speedrunner871",
+            "link": "https://youtu.be/euoVKGAON0o",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }
