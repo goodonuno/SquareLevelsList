@@ -132,6 +132,12 @@
             "link": "",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "Speedrunner871",
+            "link": "https://youtu.be/euoVKGAON0o",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }
