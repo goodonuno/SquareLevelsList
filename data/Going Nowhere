@@ -9,6 +9,12 @@
     "password": "Free To Copy",
     "records": [
         {
+            "user": "DaReal",
+            "link": "https://youtu.be/_TRSdc9wnQ4?si=SUdVVKg1dHgSx-j2",
+            "percent": 100,
+            "hz": 60
+         },
+        {
             "user": "4point5",
             "link": "",
             "percent": 89,
