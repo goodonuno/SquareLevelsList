@@ -25,6 +25,12 @@
             "link": "https://www.youtube.com/watch?v=xAalJOVF-C0",
             "percent": 100,
             "hz": 240
-          }
+          },
+        {
+            "user": "DrewJourneyy",
+            "link": "https://www.youtube.com/watch?v=vobIesthfOA",
+            "percent": 100,
+            "hz": 240
+        }
     ]
 }
