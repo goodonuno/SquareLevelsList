@@ -121,6 +121,12 @@
             "link": "https://youtu.be/euoVKGAON0o",
             "percent": 100,
             "hz": 60
+        },
+         {
+            "user": "FiguringWhat",
+            "link": "https://youtu.be/-gwKVOkxveQ",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
