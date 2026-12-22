@@ -13,6 +13,12 @@
             "link": "https://www.youtube.com/watch?v=nv1A_35iXx8",
             "percent": 100,
             "hz": 144
-         }
+         },
+        {
+            "user": "Murel",
+            "link": "",
+            "percent": 100,
+            "hz": 60
+        }
     ]
 }
