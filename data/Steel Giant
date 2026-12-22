@@ -1,0 +1,24 @@
+{
+    "id": 146772682,
+    "name": "Steel Giant",
+    "author": "ApolloDerg",
+    "creators": ["ApolloDerg"],
+    "verifier": "ApolloDerg",
+    "verification": "https://youtu.be/xcd9SKI3f6A?si=dFtdQ0iRbEdf1Avu",
+    "percentToQualify": "41",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "Murel",
+            "link": "",
+            "percent": 100,
+            "hz": 60
+         },
+        {
+            "user": "HelloItsMee",
+            "link": "https://youtu.be/xcd9SKI3f6A?si=dFtdQ0iRbEdf1Avu",
+            "percent": 100,
+            "hz": 60
+        }
+    ]
+}
