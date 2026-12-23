@@ -67,6 +67,12 @@
             "link": "https://youtu.be/eI3XDIG_wH0?si=4VdACtPHtUWijcoS",
             "percent": 100,
             "hz": 240
+        },
+                {
+            "user": "ApolloDerg",
+            "link": "https://www.youtube.com/watch?v=JTf_KYibid4&feature=youtu.be",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }
