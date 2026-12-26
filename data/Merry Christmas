@@ -1,0 +1,18 @@
+{
+    "id": 154571238,
+    "name": "Merry Christmas",
+    "author": "Veinticomma",
+    "creators": ["Veinticomma"],
+    "verifier": "Veinticomma",
+    "verification": "https://youtu.be/HRNhM_7Xr8Y",
+    "percentToQualify": "52",
+    "password": "Free To Copy",
+    "records": [
+        {
+            "user": "4point5",
+            "link": "https://youtu.be/Cp_K7s1krCA",
+            "percent": 100,
+            "hz": 144
+        }
+    ]
+}
