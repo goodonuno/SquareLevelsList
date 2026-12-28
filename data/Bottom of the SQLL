@@ -133,6 +133,13 @@
             "link": "https://youtu.be/euoVKGAON0o",
             "percent": 100,
             "hz": 60
+        },
+        {
+            "user": "Squid",
+            "link": "https://www.youtube.com/watch?v=V3aP0oDod58",
+            "percent": 100,
+            "hz": 240,
+            "date": "2026-11-16"
         }
     ]
 }

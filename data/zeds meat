@@ -8,5 +8,11 @@
     "percentToQualify": "56",
     "password": "Free To Copy",
     "records": [
+        {
+            "user": "Speedrunner871",
+            "link": "https://youtu.be/CQdkLZ3BRME",
+            "percent": 100,
+            "date": "2026-10-20"
+        }
     ]
 }
