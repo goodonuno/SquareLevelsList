@@ -1,18 +1,34 @@
 import { round, score } from './score.js';
+import { isFirstRecordOfPlayer } from './listUtil.js';
 
 /**
  * Path to directory containing `_list.json` and all levels
  */
 const dir = '/data';
 
+let cachedList = null;
+
 export async function fetchList() {
-    const listResult = await fetch(`${dir}/_list.json`);
+    if (cachedList) {
+        return cachedList;
+    }
+
+    const list = await loadList();
+    if (list && list.every(([_, err]) => !err)) {
+        cachedList = list;
+    }
+
+    return list;
+}
+
+async function loadList() {
     try {
+        const listResult = await fetch(`${dir}/_list.json`);
         const list = await listResult.json();
         return await Promise.all(
             list.map(async (path, rank) => {
-                const levelResult = await fetch(`${dir}/${path}`);
                 try {
+                    const levelResult = await fetch(`${dir}/${path}`);
                     const level = await levelResult.json();
 
                     // Don't list the verifier's record as a player record
@@ -23,8 +39,9 @@ export async function fetchList() {
                                 String(record.user || '').toLowerCase() !==
                                 verifier,
                         )
+                        .filter(isFirstRecordOfPlayer(level.name, rank))
                         .sort((a, b) => b.percent - a.percent);
-
+                        
                     return [
                         {
                             ...level,
@@ -68,7 +85,7 @@ export function firstVictorOf(level) {
 }
 
 export async function fetchLeaderboard() {
-    const list = await fetchList();
+    const list = (await fetchList()) || [];
 
     const scoreMap = {};
     const errs = [];

@@ -209,22 +209,26 @@
 }
 
 .page-list .level-container .level .stat-value {
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
+    position: relative;
 }
-.page-list .level-container .level .copy-btn {
+.page-list .level-container .level .copy-id {
+    padding: 0;
     border: none;
-    cursor: pointer;
+    background: none;
     font: inherit;
-    padding: 0.25rem 0.75rem;
-    border-radius: 0.5rem;
-    background-color: var(--color-background-hover);
-    color: var(--color-on-background);
+    color: inherit;
+    cursor: pointer;
 }
-.page-list .level-container .level .copy-btn:hover {
-    background-color: var(--color-primary);
-    color: var(--color-on-primary);
+.page-list .level-container .level .copy-id:hover {
+    text-decoration: underline;
+}
+.page-list .level-container .level .copied {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: #00b54b;
 }
 
 .page-list .level-container .level .records .records-badges {

@@ -53,7 +53,7 @@ export default {
                     <table class="board">
                         <tr v-for="(ientry, i) in filteredPlayers" :key="ientry.user">
                             <td class="rank">
-                                <p class="type-label-lg">#{{ i + 1 }}</p>
+                                <p class="type-label-lg">#{{ ranks.get(ientry.user) }}</p>
                             </td>
                             <td class="total">
                                 <p class="type-label-lg">{{ metric(ientry) }}</p>
@@ -190,24 +190,30 @@ export default {
         },
     },
     computed: {
+        // Orders the leaderboard by current selected stat
+        rankedPlayers() {
+            return this.sortedPlayers(this.leaderboard);
+        },
+        ranks() {
+            return new Map(
+                this.rankedPlayers.map((entry, i) => [entry.user, i + 1]),
+            );
+        },
         filteredPlayers() {
             const q = this.lbQuery.trim().toLowerCase();
 
             // Searching looks through everyone, so a player with none of the
             // sorted stat can still be found and opened.
             if (q) {
-                return this.sortedPlayers(
-                    this.leaderboard.filter((entry) =>
-                        entry.user.toLowerCase().includes(q),
-                    ),
+                return this.rankedPlayers.filter((entry) =>
+                    entry.user.toLowerCase().includes(q),
                 );
             }
 
             // Browsing hides anyone with none of the sorted stat
-            return this.sortedPlayers(
-                this.leaderboard.filter((entry) => this.sortValue(entry) > 0),
-            );
+            return this.rankedPlayers.filter((entry) => this.sortValue(entry) > 0);
         },
+        
         entry() {
             return (
                 this.leaderboard[this.selected] || {
