@@ -38,6 +38,13 @@
             "percent": 100,
             "hz": 240,
             "date": "2026-12-28"
+        },
+        {
+            "user": "Veinticomma",
+            "link": "https://youtu.be/DnMjhykgCA4",
+            "percent": 100,
+            "hz": 60,
+            "date": "2026-12-28"
         }
     ]
 }
