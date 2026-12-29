@@ -19,6 +19,13 @@
             "link": "https://youtu.be/8o-i2TaHzo8",
             "percent": 100,
             "hz": 60
-        }
+        },        
+        {
+            "user": "4point5",
+            "link": "https://youtu.be/sKMbCVEPlmU",
+            "percent": 100,
+            "hz": 144
+            "date": "2026-12-29"
+         },
     ]
 }
