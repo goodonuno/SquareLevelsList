@@ -8,5 +8,17 @@
     "percentToQualify": 70,
     "password": "Free To Copy",
     "records": [
+        {
+            "user": "4point5",
+            "link": "https://youtu.be/kUB1lLq1NAg",
+            "percent": 100,
+            "hz": 144
+        },
+        {
+            "user": "DaReal",
+            "link": "",
+            "percent": 70,
+            "hz": 60
+        }
     ]
 }
