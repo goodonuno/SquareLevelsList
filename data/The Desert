@@ -32,6 +32,12 @@
             "percent": 100,
             "hz": 240,
             "date": "2026-12-28"
+        },
+        {
+            "user": "DaReal",
+            "link": "https://youtu.be/WC_nGLLYbEg?is=RQ3XRzFaXFn5eaVm",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }
